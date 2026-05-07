@@ -1,0 +1,4 @@
+// AlunoDeGraduacao passa no teste É-UM Pessoa (IS-A)
+public class AlunoDeGraduacao extends Pessoa {
+    double nota1, nota2, notaFinal;
+}
